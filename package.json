@@ -1,0 +1,23 @@
+{
+  "private": true,
+  "name": "test-tri-bl",
+  "version": "0.0.0",
+  "license": "BSD-3-Clause",
+  "type": "module",
+  "scripts": {
+    "deploy": "devvit upload",
+    "dev": "dotenv -e .env -- devvit playtest",
+    "login": "devvit login",
+    "launch": "devvit publish",
+    "type-check": "tsc --build"
+  },
+  "dependencies": {
+    "@devvit/public-api": "^0.12.1-next-2025-08-14-23-26-23-9bf33eb27.0",
+    "@devvit/web": "^0.12.1-next-2025-08-14-23-26-23-9bf33eb27.0"
+  },
+  "devDependencies": {
+    "devvit": "^0.12.1-next-2025-08-14-23-26-23-9bf33eb27.0",
+    "dotenv-cli": "8.0.0",
+    "typescript": "5.8.3"
+  }
+}
